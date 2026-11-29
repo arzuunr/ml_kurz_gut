@@ -1,0 +1,12 @@
+# Sanal ortam (requirements.txt ile yeniden kurulur)
+.venv/
+venv/
+
+# Python / Jupyter geçici dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS / editör
+.DS_Store
+.vscode/
